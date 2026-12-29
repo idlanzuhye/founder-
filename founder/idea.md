@@ -1,7 +1,7 @@
-# TikTok Shop affiliate (working name)
+# SA Proton (nama sementara)
 
-- What it is: a TikTok Shop affiliate business: videos that promote other sellers' products and earn a commission on each sale. It is the founder's first business step.
-- Who it is for: young single men aged 18-30 in Malaysia, interested in energy, gym or looks.
-- What it sells, at what price: shilajit gummies as the lead product. Selling price and commission rate: not known yet (open question).
-- Where and how: online, in Malaysia. Buyers find it through TikTok videos and check out in TikTok Shop; the seller, not the affiliate, holds stock and ships.
-- Budget and constraints: not stated yet (open question).
+- Apa: menjadi sales advisor (SA) kereta Proton baru di pengedar sah, dan mencari pembeli melalui video TikTok.
+- Untuk siapa: pembeli kereta baru di Malaysia. Cadangan fokus pertama (belum disahkan): anak muda yang membeli kereta pertama.
+- Apa dijual, pada harga berapa: kereta Proton baru pada harga rasmi. Pendapatan SA ialah komisen; kadar komisen dan gaji pokok belum diketahui.
+- Di mana dan bagaimana: Malaysia (kawasan belum ditetapkan). Penonton TikTok menghubungi SA melalui WhatsApp, kemudian test drive, permohonan loan dan pendaftaran kereta melalui pengedar.
+- Bajet dan kekangan: belum dinyatakan.

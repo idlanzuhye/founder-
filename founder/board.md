@@ -1,48 +1,48 @@
-# Board summary: TikTok Shop affiliate, shilajit gummies first
+# Ringkasan board: SA Proton kereta baru + TikTok
 
-**Vote: 3 fund if, 0 fund, 0 pass. Average score 3.7/10.**
+**Undian: 3 FUND IF, 0 FUND, 0 PASS. Purata skor 4.7/10.** (Affiliate gummies shilajit: 3.7/10, lihat `archive/tiktok-affiliate/board.md`.)
 
-| lens | score | vote | becomes PASS when |
+| lensa | skor | undi | bertukar PASS jika |
 | --- | ---: | --- | --- |
-| Offers | 4 | FUND IF | registration, price or commission can't be confirmed (PASS on shilajit, not on affiliate work) |
-| Monopoly | 3 | FUND IF | the channel can't own one narrow audience and name a gap rivals leave |
-| Product | 4 | FUND IF | the product's status can't be confirmed, or the founder would not reorder it (PASS on shilajit) |
+| Offers | 5 | FUND IF | tiada syarat PASS dinyatakan |
+| Monopoly | 4 | FUND IF | pengedar tak beri jawapan bertulis, atau tiada jurang jelas berbanding SA lain |
+| Product | 5 | FUND IF | tiada satu fokus untuk 30 hari, atau pengedar tak beri jawapan bertulis |
 
-## Risks more than one member raised
+## Risiko yang dibangkitkan lebih daripada seorang
 
-1. **No exact product is named, and its legal status is unknown** (all three). TikTok Shop Malaysia says supplements [need a MAL number or NPRA notification](https://www.thestar.com.my/news/nation/2026/05/02/save-a-dime-risk-a-life-beware-of-cheap-fake-meds-online) before listing, but NPRA [lists gummies among food forms](https://www.npra.gov.my/index.php/en/classification-guideline/product-classification-guideline.html). Which rule covers shilajit gummies is still to check.
-2. **Others control the offer** (all three). The seller sets price, commission, stock, quality and refunds.
-3. **The claims may outrun the proof** (Offers, Product; Monopoly adds that banned claims could cost videos or the account, to check). The best-known trial found tested [men aged 45 to 55](https://www.nutraingredients.com/Article/2015/10/06/Shilajit-supplements-may-boost-testosterone-for-healthy-men-RCT/), not men of 18 to 30, and the report does not mention gummies.
-4. **Anyone can copy it** (Monopoly, Offers). Other affiliates may be able to promote the same item on the same terms.
+1. **Tiada beza dengan SA lain** (ketiga-tiga). Kereta dan harga rasmi sama. Tanpa kelebihan, pembeli banding diskaun dan hadiah, dan komisen terhakis.
+2. **Loan tak lulus** (ketiga-tiga). Kerja dibuat tetapi tiada komisen. Kadar sebenar belum diketahui; satu dakwaan ejen, kira-kira 90% untuk Gen Z, [tiada data rasmi](https://newswav.com/article/m-sian-car-dealer-claims-most-gen-z-s-who-failed-their-car-loan-was-due-to-A2602_GDs0ul).
+3. **Pihak lain mengawal hasil** (ketiga-tiga). Pengedar, Proton dan bank menentukan komisen, stok, promosi dan loan.
 
-## Conditions checklist
+Kekuatan pasaran: Proton menjual 202,668 unit pada Januari-November 2026, naik 41.4% ([The Star](https://www.thestar.com.my/business/business-news/2026/12/03/proton-sales-surpass-200000-units-for-first-time-since-2002)).
 
-Before filming:
-- [ ] Name one exact brand and seller.
-- [ ] Confirm with NPRA how it is classified, check any registration number, and confirm which claims are allowed.
-- [ ] Get price, commission and return rate; run `/founder-cfo`.
-- [ ] Order and try it as a normal customer would. If you would not reorder, do not promote it.
+## Senarai syarat
 
-The channel:
-- [ ] Choose one narrow group of young men, and one honest promise (energy, gym or looks).
-- [ ] Say in one sentence what this channel does that rivals do not (`/founder-competitors`).
-- [ ] No testosterone, sexual-performance, medical or guaranteed-result claims. Disclose the commission.
-- [ ] Ask the seller for a real voucher, bundle or refund promise.
+Sebelum terima kerja, dapatkan jawapan bertulis daripada pengedar:
+- [ ] Gaji pokok, komisen setiap model, masa bayaran dan target.
+- [ ] Boleh kerja sambilan atau tidak.
+- [ ] Boleh iklan di TikTok peribadi, dan siapa pemilik akaun serta prospek.
+- [ ] Cara menghantar dan menyimpan IC serta slip gaji pelanggan.
 
-The test:
-- [ ] Set a cap on videos, weeks and money, plus a target for completed sales, before starting. Stop or change product if it misses.
-- [ ] Film one easier-to-prove product for the same buyer alongside it, and compare earnings per video after returns.
-- [ ] Line up one way to reach the audience outside TikTok.
+Sebelum buat banyak video:
+- [ ] Pilih satu kawasan, satu jenis pembeli, dan satu atau dua model. Tangguhkan affiliate 30 hari.
+- [ ] Cari satu perkara yang SA lain belum buat dengan baik (`/founder-competitors`).
+- [ ] Bina satu pakej, contohnya "Kereta Pertama Tanpa Pening": semakan bajet, pilihan model, senarai dokumen, kemas kini status.
+- [ ] Sediakan balasan WhatsApp pertama dan tapisan kelayakan sebelum test drive. Jangan janji loan lulus.
+- [ ] Uji penerangan dengan 10 orang sasaran; cadangan lulus: 7 faham langkah seterusnya.
 
-## Where the members disagree
+Ujian 30 hari, selepas pengedar benarkan:
+- [ ] Kira perbualan WhatsApp layak, test drive dan permohonan loan, bukan views. Cadangan awal: 20 perbualan layak dan 5 test drive; semak dengan `/founder-cfo`.
 
-- **What to fix first.** Offers: proof and the reason to buy. Monopoly: a narrow audience and a gap. Product: a named product the founder has tried.
-- **What a failure means.** Offers and Product would drop shilajit and keep going with another product. Monopoly would pass on the whole business if it has no audience of its own.
+## Di mana board tak sependapat
 
-## The strongest version of this business
+- **Apa perlu dibaiki dahulu.** Offers: loan dan pakej. Monopoly: kawasan dan jurang pasaran. Product: pengalaman pembeli dari WhatsApp hingga kunci.
+- **Bila perlu berhenti.** Monopoly berhenti jika tiada jurang. Product berhenti jika tiada fokus. Offers akan ubah tawaran atau kumpulan sasaran.
 
-This differs from the pitch. The business is not "sell shilajit gummies"; it is a trusted TikTok channel that honestly tests products for one narrow group of young men in Malaysia. Shilajit gummies are one early test, not the foundation. If they fail the checks or the sales test, the channel moves to another product and keeps its audience.
+## Versi paling kuat
 
-## Still open
+Ini lebih sempit daripada idea asal. Bukan "SA Proton yang ada TikTok", tetapi orang yang membantu pembeli kereta pertama di satu kawasan, dari kira bajet sampai dapat kunci. Kereta boleh dibeli daripada sesiapa; kejelasan dan kepercayaan itulah yang dijual. Rujukan pelanggan dan jenama peribadi boleh menjadi milik pengasas untuk jangka panjang.
 
-Price, commission, returns (`/founder-cfo`); number of rival creators and sellers (`/founder-competitors`); whether these men want and trust it (`/founder-consumer`). Not legal advice: confirm rules with NPRA and TikTok Shop.
+## Masih terbuka
+
+Komisen, gaji dan prospek bagi setiap jualan (`/founder-cfo`); SA Proton lain di TikTok (`/founder-competitors`); apa yang paling merisaukan pembeli kereta pertama (`/founder-consumer`). Angka ujian ialah cadangan board, bukan data pasaran.

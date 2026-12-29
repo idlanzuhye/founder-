@@ -1,20 +1,20 @@
-# Board brief
+# Brief untuk board
 
-- What it is: a TikTok Shop affiliate business: videos that promote other sellers' products and earn a commission on each sale. It is the founder's first business step.
-- Who it is for: young single men aged 18-30 in Malaysia, interested in energy, gym or looks.
-- What it sells, at what price: shilajit gummies as the lead product. Selling price and commission rate: not known yet (open question).
-- Where and how: online, in Malaysia. Buyers find it through TikTok videos and check out in TikTok Shop; the seller, not the affiliate, holds stock and ships.
-- Budget and constraints: not stated yet (open question).
+- Apa: menjadi sales advisor (SA) kereta Proton baru di pengedar sah, dan mencari pembeli melalui video TikTok.
+- Untuk siapa: pembeli kereta baru di Malaysia. Cadangan fokus pertama (belum disahkan): anak muda yang membeli kereta pertama.
+- Apa dijual, pada harga berapa: kereta Proton baru pada harga rasmi. Pendapatan SA ialah komisen; kadar komisen dan gaji pokok belum diketahui.
+- Di mana dan bagaimana: Malaysia (kawasan belum ditetapkan). Penonton TikTok menghubungi SA melalui WhatsApp, kemudian test drive, permohonan loan dan pendaftaran kereta melalui pengedar.
+- Bajet dan kekangan: belum dinyatakan.
 
-## Context for a reader who knows nothing else
+## Konteks
 
-- An affiliate does not own the product, set its price or handle delivery. Income is commission on completed sales.
-- The founder asked for TikTok affiliate as the first thing to do, and chose shilajit gummies from several options.
-- "Shilajit gummies" is the product type. No brand or seller has been named.
+- SA tidak memiliki stok dan tidak menetapkan harga kereta. Pengedar, Proton dan bank mengawal stok, harga, promosi dan kelulusan loan.
+- Ini idea kedua pengasas; idea pertama ialah affiliate TikTok. Kedua-duanya belum bermula setakat yang dinyatakan.
+- Pengasas memilih kereta baru, bukan kereta terpakai.
 
-## Not known yet
+## Belum diketahui
 
-- Selling price, commission rate, return or cancellation rate
-- Brand and seller, and the product's registration status in Malaysia
-- Current audience size, past videos and past sales
-- Budget, hours available each week, income target
+- Gaji pokok, komisen setiap model, masa bayaran, target dan syarat pengedar
+- Sama ada boleh kerja sambilan, dan peraturan pengedar tentang iklan TikTok peribadi
+- Pengalaman jualan, lesen memandu, saiz audiens, masa dan bajet pengasas
+- Kadar loan ditolak dan berapa ramai prospek diperlukan untuk satu jualan

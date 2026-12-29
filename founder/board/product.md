@@ -1,29 +1,38 @@
-# Product lens
-Score: 4/10 | Vote: FUND IF
+# Lensa Product
 
-## What is strong
-- **One clear start.** One buyer group, one product type, one platform.
-- **Easy to change.** The founder holds no stock, so a weak product can be dropped quickly.
+Skor: 5/10 | Undi: FUND IF
 
-The founder's real product is not the gummy. It is the video, and whether a young man can trust it. That is the one thing to do brilliantly.
+Kereta itu bukan produk pengasas. Produk sebenarnya ialah **pengalaman membeli kereta pertama tanpa keliru**. Idea ini hanya menarik jika pengalaman itu jelas lebih baik daripada SA lain.
 
-## What would kill it (the top 3, most dangerous first)
-1. **There is no actual product yet.** No brand, seller or registration status is named, so nobody can judge taste, contents or results. TikTok Shop Malaysia says medicines and supplements need a MAL number or NPRA (the drug regulator) notification before listing ([The Star](https://www.thestar.com.my/news/nation/2026/05/02/save-a-dime-risk-a-life-beware-of-cheap-fake-meds-online)). But NPRA's guideline lists gummies among food forms ([NPRA](https://www.npra.gov.my/index.php/en/classification-guideline/product-classification-guideline.html)). Which rule applies to shilajit gummies is **to check**.
-2. **The video may promise what the gummy cannot deliver.** "Energy, gym or looks" is three promises. If the buyer feels nothing after opening the jar, trust in the next video goes too. Which claims are allowed is **to check**.
-3. **The founder does not own the experience after the click.** The seller controls quality, packing, delivery, refunds and stock. The buyer may still blame the face in the video.
+## Apa yang kuat
 
-## The questions I would ask the founder
-- Which exact brand and seller? Have you used it yourself, and would you give it to a friend?
-- What does he notice in the first five minutes, and after the jar is finished?
-- Why gummies, and not another form or a simpler product? (/founder-competitors)
-- Which of energy, gym or looks matters most to him? What makes him distrust a video? (/founder-consumer)
-- What are the price, commission and cancellation rate, and does it pay for your hours? (/founder-cfo)
+- **Boleh diterangkan dalam satu ayat:** "Saya bantu anda beli Proton pertama, dari kira bajet sampai dapat kunci."
+- **Fokus boleh jadi tajam:** satu jenama, kereta baru sahaja, pembeli kali pertama.
+- **Orang yang sama dari awal hingga akhir:** muka dalam video boleh jadi orang yang membalas WhatsApp dan menyerahkan kunci.
 
-## If FUND IF: the conditions
-1. **Name one brand and seller.** Confirm with NPRA how it is classified, and check any registration number shown. If its status cannot be confirmed, drop it and pick another product.
-2. **Buy it as a normal customer before filming.** Record ordering, delivery, packaging, label, taste and seller replies. If you would not reorder, do not promote it.
-3. **Choose one honest promise.** Cut the other two. Make no medical, hormone or sexual-performance claims, and disclose the commission.
-4. **Build the page around honest testing for young men, not shilajit.**
-5. **Run a small test first.** Set the number of videos, the end date and the sales target before starting. Change the product if it misses.
+## Apa yang boleh gagalkan idea ini (3 teratas, paling bahaya dahulu)
 
-If conditions 1 or 2 fail, my vote on shilajit gummies becomes PASS.
+1. **Pengasas tidak mengawal bahagian paling penting.** Bank menentukan loan. Pengedar dan Proton menentukan stok, harga dan promosi. Jika loan ditolak atau kereta lambat, pembeli mungkin tetap menyalahkan SA. Kadar loan ditolak belum diketahui (/founder-cfo).
+2. **Tiada perbezaan yang jelas lagi.** SA lain boleh menjual model yang sama pada harga rasmi yang sama. "Saya ada TikTok" ialah saluran, bukan produk. Apa yang SA lain sudah tawarkan belum diketahui (/founder-competitors).
+3. **Pengalaman terputus antara TikTok, WhatsApp, test drive, bank dan pendaftaran.** Balasan lambat, jawapan tidak jelas atau dokumen tercicir boleh menghilangkan kepercayaan. Lebih banyak view boleh memburukkan keadaan jika pengasas tidak sempat membalas.
+
+## Soalan saya kepada pengasas
+
+- Apa satu perkara yang anda buat jauh lebih baik daripada SA lain?
+- Apa yang pembeli terima dalam lima minit pertama selepas WhatsApp anda?
+- Jika loan ditolak, apa langkah seterusnya untuk pembeli?
+- Adakah pembeli kereta pertama benar-benar risau tentang proses, atau hanya mahu ansuran rendah? (/founder-consumer)
+- Affiliate atau kereta: yang mana satu anda akan berhenti buat dahulu?
+
+## Kalau FUND IF: syarat-syaratnya
+
+1. **Pilih satu fokus.** Pembeli kereta pertama, satu kawasan, dan satu atau dua model untuk 30 hari pertama. Tangguhkan affiliate dalam tempoh itu.
+2. **Dapatkan jawapan bertulis daripada pengedar** tentang iklan TikTok peribadi, kerja sambilan, gaji pokok, komisen dan target, sebelum menerima jawatan.
+3. **Bina lima minit pertama.** Sediakan balasan WhatsApp yang bertanya bajet, memberi anggaran kos bulanan dan menerangkan langkah seterusnya. Jangan janji loan lulus.
+4. **Tulis peta pembelian satu muka:** siapa buat apa, dokumen diperlukan, dan bila pembeli akan dapat berita. Beri kemas kini walaupun belum ada keputusan.
+5. **Jaga dokumen peribadi pembeli.** Semak cara pengedar mahu IC dan slip gaji dihantar serta disimpan. Peraturan data peribadi: perlu disemak.
+6. **Uji dengan 10 orang sasaran** sebelum menambah video. Cadangan ujian lulus: sekurang-kurangnya 7 faham langkah seterusnya tanpa penerangan tambahan.
+
+Jika syarat 1 atau 2 gagal, undi saya bertukar kepada **PASS**.
+
+*Tiada sumber luar digunakan. Memo ini berdasarkan brief dan ringkasan rangka kerja; angka ujian di atas ialah cadangan, bukan data pasaran.*

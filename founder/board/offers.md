@@ -1,31 +1,37 @@
-# Offers lens
-Score: 4/10 | Vote: FUND IF
+# Lensa Offers
+Skor: 5/10 | Undi: FUND IF
 
-## What is strong
-- **The desire is easy to name.** Energy, gym results and looks are clear dream outcomes for young men.
-- **Buyers look reachable.** The video and the checkout sit in one app. Demand and spending power in this group are unproven: /founder-consumer.
-- **Low effort.** A gummy asks little of the buyer.
-- **Cheap to test.** The seller holds the stock and ships.
+Pasaran nampak kuat, tetapi tawaran belum wujud. Setakat ini, pembeli dapat kereta dan harga rasmi yang sama daripada mana-mana SA Proton.
 
-Value equation (my judgement, out of 10): outcome 7, likelihood 2, speed 3, ease 8.
+## Apa yang kuat
+- **Permintaan sedang naik.** Proton menjual 202,668 unit pada Januari–November 2026, naik 41.4% berbanding tempoh sama tahun lepas ([The Star](https://www.thestar.com.my/business/business-news/2026/12/03/proton-sales-surpass-200000-units-for-first-time-since-2002)).
+- **Tidak perlu beli stok.** Pengedar yang pegang kereta.
+- **Masalah pembeli jelas dan boleh dibantu.** Contohnya keliru pilih model, takut loan ditolak dan tak faham kos bulanan. Bantuan ini murah untuk diberi.
 
-## What would kill it (the top 3, most dangerous first)
-1. **Buyers have no solid reason to believe it works.** The best-known trial tested purified shilajit on [75 men aged 45 to 55 for 90 days](https://www.nutraingredients.com/Article/2015/10/06/Shilajit-supplements-may-boost-testosterone-for-healthy-men-RCT/). That is not this buyer, and the report does not mention gummies. Promising him those results would mislead him.
-2. **No product is named, so its legality is unknown.** TikTok Shop Malaysia says supplements [need a MAL number or NPRA notification](https://www.thestar.com.my/news/nation/2026/05/02/save-a-dime-risk-a-life-beware-of-cheap-fake-meds-online) before listing. Which claims an affiliate may make is to check.
-3. **The founder does not control the offer.** The seller sets the price, bundle and guarantee. Other affiliates may be able to promote the same listing, leaving only the video to stand out.
+| Nilai kepada pembeli | Skor | Sebab |
+|---|---|---|
+| Hasil impian | 8/10 | Kereta baru pertama |
+| Keyakinan akan berjaya | 3/10 | Belum ada bukti; loan tak pasti |
+| Masa | 5/10 | Bergantung pada bank dan stok |
+| Usaha | 4/10 | Dokumen, loan dan test drive |
 
-## The questions I would ask the founder
-- Which exact brand and seller, and does its MAL number match on the NPRA website?
-- What are the price, commission rate and return rate? (/founder-cfo)
-- Which one problem does this buyer pay to fix today, and with what? (/founder-consumer)
-- How many affiliates and rival products target him already? (/founder-competitors)
-- Would the seller give your viewers a real voucher, bundle or refund promise?
+Skor ini penilaian saya, bukan data. Untuk masa dan usaha, skor tinggi bermaksud lebih mudah untuk pembeli.
 
-## If FUND IF: the conditions
-1. **Product check first.** Name one product and confirm its registration and permitted claims before filming.
-2. **Numbers before volume.** Get price, commission and returns in writing, then run /founder-cfo.
-3. **Honest proof.** Show the label, taste, price per day and your own dated use. Make no testosterone, sexual performance or guaranteed-result claims.
-4. **A better reason to buy from you.** Ask the seller for a real voucher or refund promise. Add a free beginner gym checklist if platform rules allow.
-5. **A small test with a stop rule.** Film one shilajit product beside one easier-to-prove product for the same buyer. Set the sales target and end date beforehand. Keep whichever earns more per video after returns.
+## Apa yang boleh gagalkan idea ini (3 teratas, paling bahaya dahulu)
+1. **Anak muda berminat, tetapi loan tak lulus.** Seorang ejen mendakwa kira-kira 90% permohonan Gen Z ditolak, tetapi tiada data rasmi yang mengesahkannya ([Newswav](https://newswav.com/article/m-sian-car-dealer-claims-most-gen-z-s-who-failed-their-car-loan-was-due-to-A2602_GDs0ul)). Kalau kadar sebenar tinggi, banyak kerja tidak menghasilkan komisen.
+2. **Tiada beza dengan SA lain.** Tanpa kelebihan, pembeli akan minta diskaun atau hadiah, dan itu boleh makan komisen.
+3. **Pendapatan tak diketahui dan bukan dalam kawalan anda.** Gaji, komisen, stok dan peraturan iklan ditentukan oleh pihak lain.
 
-If condition 1 or 2 cannot be met, my vote becomes PASS on shilajit, not on affiliate work itself.
+## Soalan saya kepada pengasas
+- Berapa gaji pokok, komisen setiap model dan tempoh bayarannya? Tanya pengedar, kemudian guna /founder-cfo.
+- Berapa prospek diperlukan untuk satu kereta didaftarkan? Tanya SA aktif, kemudian guna /founder-cfo.
+- Apa yang SA Proton lain di TikTok sudah tawarkan? Guna /founder-competitors.
+- Adakah pembeli kereta pertama lebih risau tentang loan, model atau kos bulanan? Guna /founder-consumer.
+- Kenapa pembeli patut percaya anda sebelum ada testimoni?
+
+## Kalau FUND IF: syarat-syaratnya
+1. **Dapatkan terma bertulis** tentang gaji, komisen, target dan kebenaran iklan TikTok sebelum terima kerja.
+2. **Tapis kelayakan awal** sebelum test drive: pendapatan, komitmen bulanan dan rekod bayaran. Jangan janji loan lulus. Tanya pengedar cara kendali data pelanggan.
+3. **Bina satu pakej bernama**, contohnya "Kereta Pertama Tanpa Pening": semakan bajet, pilihan model, senarai dokumen, kemas kini status dan bantuan selepas ambil kereta.
+4. **Beri jaminan yang anda boleh kawal**, contohnya kemas kini status setiap hari bekerja. Jangan jamin kelulusan atau tarikh kereta siap.
+5. **Uji 30 hari.** Sasaran cadangan saya: 20 perbualan WhatsApp yang layak dan 5 test drive. Kalau tak capai, ubah tawaran atau kumpulan sasaran.

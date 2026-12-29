@@ -1,31 +1,34 @@
-# Monopoly lens
-Score: 3/10 | Vote: FUND IF
+# Lensa Monopoly
 
-Only as a small, capped test. "affiliate for shilajit gummies" is a job inside someone else's shop, not yet a business with a position of its own.
+Skor: 4/10 | Undi: FUND IF
 
-## What is strong
-- **Checkout is solved.** The seller holds stock and ships, and TikTok Shop takes payment.
-- **The buyer is narrow.** Young single men who care about energy, gym or looks can become a small market to own.
-- **One asset is possible: a brand.** Of the four sources of durability, only a trusted face or channel is realistic here.
+Setakat ini, idea ini belum ada kelebihan yang susah ditiru. Undi FUND IF hanya untuk ujian kecil, bukan untuk terus melabur besar.
 
-## What would kill it (the top 3, most dangerous first)
-1. **Nothing stops a copycat.** Sellers can open a product to [TikTok creators generally](https://ads.tiktok.com/resources/help/article/about-open-collaborations-in-seller-center), so others may promote the same item on the same terms. TikTok Shop Malaysia has said its Affiliate Link is [open to local creators regardless of follower count](https://worldofbuzz.com/ahead-of-12-12-tiktok-shop-launches-affiliate-link-to-unlock-more-income-options-for-msian-creators/). A winning video can be imitated long before month six.
-2. **Others control the income.** The seller sets price, commission and stock; TikTok controls reach and rules. Either can end the business. The product's Malaysian registration status is unknown, and an unregistered product or a banned health claim could take down the videos or account (to check).
-3. **No secret and no proven distribution.** The brief names no insight, audience or past sales.
+## Apa yang kuat
 
-## The questions I would ask the founder
-- What do you know about these men that other affiliates miss?
-- Which smaller group could you own first: beginner gym-goers, night-shift workers, one language or one city?
-- How many Malaysian creators and sellers already push shilajit gummies, and at what price? (/founder-competitors)
-- Do these buyers trust the product, and what makes them refuse? (/founder-consumer)
-- What are the price, commission and return rate, and how many videos would the first 100 sales take? (/founder-cfo)
-- If this product vanished tomorrow, what would you still own?
+- **Cara cari pembeli sudah difikirkan.** TikTok ke WhatsApp ke test drive ialah laluan yang jelas. Banyak idea gagal kerana tiada laluan langsung.
+- **Tak perlu beli stok.** Risiko modal nampaknya lebih rendah, tetapi kos permulaan masih belum dikira.
+- **Boleh bermula kecil.** Contohnya, pembeli kereta pertama di satu kawasan sahaja. Pasaran sekecil itu lebih mudah dikuasai daripada "semua pembeli kereta di Malaysia".
 
-## If FUND IF: the conditions
-1. **Own the audience, not the gummy.** Build one channel for one narrow group, with shilajit as its first product.
-2. **Name the gap.** Finish /founder-competitors and state in one sentence what this channel does that rivals do not.
-3. **Clear the product first.** Name the seller and confirm registration and permitted claims with the Malaysian regulator before posting.
-4. **Prove distribution cheaply.** Set a cap on videos, weeks and money in advance, plus a minimum number of completed sales. Miss it and stop.
-5. **Reduce dependence.** Line up a second product for the same men, and one way to reach them outside TikTok.
+## Apa yang boleh gagalkan idea ini (3 teratas, paling bahaya dahulu)
 
-If conditions 1 and 2 cannot be met, my vote becomes PASS.
+1. **Tiada apa yang membezakan anda daripada SA Proton lain.** Kereta sama, harga rasmi sama, dan anda tak kawal stok, promosi atau loan. Kalau pembeli hanya banding diskaun atau hadiah, komisen anda yang akan terhakis. Bilangan SA yang sudah aktif di TikTok belum diketahui: jalankan `/founder-competitors`.
+2. **Mudah ditiru, dan asasnya milik orang lain.** SA lain boleh buat video yang sama dalam bulan keenam. Pengedar boleh ubah syarat, dan TikTok boleh ubah capaian video. Yang boleh jadi milik anda hanyalah jenama peribadi, kepercayaan dan rujukan pelanggan. Ketiga-tiganya belum ada bukti.
+3. **Penonton ramai tak semestinya jadi pembeli.** Video boleh ditonton seluruh negara, tetapi test drive perlukan orang yang berdekatan. Anak muda pula mungkin tersekat di loan. Kos dan bilangan prospek bagi satu jualan belum diketahui: jalankan `/founder-cfo`.
+
+## Soalan saya kepada pengasas
+
+- Kawasan mana yang anda mahu kuasai dahulu?
+- Apa yang anda tahu tentang pembeli kereta pertama yang SA lain tak tahu atau tak endahkan? Uji jawapannya dengan `/founder-consumer`, kemudian dengan orang sebenar.
+- Kenapa pembeli patut pilih anda, kalau SA lain beri harga yang sama?
+- Dari mana datangnya 100 prospek pertama, dan berapa kos setiap seorang?
+- Kalau anda bertukar pengedar, adakah akaun TikTok dan pelanggan kekal dengan anda?
+
+## Kalau FUND IF: syarat-syaratnya
+
+1. **Pilih satu kawasan dan satu jenis pembeli.** Cadangan: pembeli kereta pertama yang keliru tentang loan.
+2. **Dapatkan jawapan bertulis daripada pengedar** tentang komisen, kerja sambilan, iklan TikTok peribadi dan pemilikan akaun.
+3. **Cari jurang yang jelas.** `/founder-competitors` mesti tunjuk sesuatu yang SA lain di kawasan itu belum buat dengan baik.
+4. **Uji 30 hari selepas pengedar benarkan.** Kira prospek WhatsApp dari kawasan itu, test drive dan permohonan loan, bukan views. Tetapkan sasaran dengan `/founder-cfo` sebelum mula.
+
+Kalau syarat 2 atau 3 gagal, undi saya bertukar kepada PASS.
