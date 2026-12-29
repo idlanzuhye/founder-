@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Mungkin aku WhatsApp sebab kira percuma, tapi aku tanya 3-4 SA lain sekali. SA ni langsung tak sebut rebat atau hadiah, jadi kalau orang lain bagi lebih, aku booking dengan dia.",
+  "objection": "Loan aku lulus ke? Gaji tak besar, rekod kredit nipis, tiap bulan kena hantar duit dekat mak ayah. RM427 tu belum masuk minyak dan insurans, deposit pun nak dekat RM4 ribu.",
+  "would_change_my_mind": "Tunjuk rebat atau hadiah yang jelas, sama atau lebih baik dari SA lain, bertulis dalam sebut harga.",
+  "price_too_cheap": 25000,
+  "price_cheap": 35000,
+  "price_expensive": 42000,
+  "price_too_expensive": 47000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Pendapatan aku lebih kurang RM1,900 sebulan dan tak tetap. RM427 tu baru ansuran, belum campur minyak, insurans dan servis, lepas tu nak kena ada deposit dekat RM4 ribu lagi. Penat basah naik motor pun, bulan ni memang belum mampu.",
+  "objection": "Kerja gig macam aku ni bank nak lulus ke? Takut dah bagi semua dokumen, lepas tu SA senyap je.",
+  "would_change_my_mind": "Kalau ada bukti pekerja gig gaji macam aku lulus loan, dan semua kos kereta sebulan tak lebih RM500 walaupun bulan income aku teruk.",
+  "price_too_cheap": 20000,
+  "price_cheap": 28000,
+  "price_expensive": 36000,
+  "price_too_expensive": 42000
+}

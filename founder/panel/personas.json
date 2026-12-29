@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Tess",
+  "age": 30,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 28000,
+  "behaviour": "Banding banyak SA",
+  "behaviour_how": "Anda WhatsApp beberapa SA dan pilih rebat atau hadiah paling banyak.",
+  "objection": "Loan aku lulus ke? Gaji tak besar dan rekod kredit pun nipis.",
+  "habit": "Hantar duit kepada ibu bapa setiap bulan"
+ },
+ {
+  "id": "P002",
+  "name": "Marcus",
+  "age": 23,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 23000,
+  "behaviour": "Banding Perodua dan Proton",
+  "behaviour_how": "Anda bandingkan Saga dengan Axia, Bezza dan Myvi, termasuk nilai jual semula.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Tumpang kereta kawan atau keluarga"
+ },
+ {
+  "id": "P003",
+  "name": "Dana",
+  "age": 28,
+  "segment": "Kerja gig atau bekerja sendiri, pendapatan tak tetap",
+  "income": 27000,
+  "behaviour": "Banding banyak SA",
+  "behaviour_how": "Anda WhatsApp beberapa SA dan pilih rebat atau hadiah paling banyak.",
+  "objection": "Kereta terpakai lagi murah, dan aku tak perlu hutang 9 tahun.",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P004",
+  "name": "Ethan",
+  "age": 29,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 20000,
+  "behaviour": "Nak cepat",
+  "behaviour_how": "Anda perlukan kereta untuk kerja dan pilih siapa yang boleh uruskan dengan cepat.",
+  "objection": "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+  "habit": "Hantar duit kepada ibu bapa setiap bulan"
+ },
+ {
+  "id": "P005",
+  "name": "Priya",
+  "age": 22,
+  "segment": "Kerja gig atau bekerja sendiri, pendapatan tak tetap",
+  "income": 23000,
+  "behaviour": "Kira bulanan dahulu",
+  "behaviour_how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Pergi kerja naik motor, dan selalu basah bila hujan"
+ },
+ {
+  "id": "P006",
+  "name": "Wes",
+  "age": 28,
+  "segment": "Gaji lebih selesa, sekitar RM3,500 hingga RM5,500 sebulan",
+  "income": 58000,
+  "behaviour": "Banding Perodua dan Proton",
+  "behaviour_how": "Anda bandingkan Saga dengan Axia, Bezza dan Myvi, termasuk nilai jual semula.",
+  "objection": "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+  "habit": "Tengok TikTok sejam setiap malam"
+ },
+ {
+  "id": "P007",
+  "name": "Andre",
+  "age": 20,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 40000,
+  "behaviour": "Banding Perodua dan Proton",
+  "behaviour_how": "Anda bandingkan Saga dengan Axia, Bezza dan Myvi, termasuk nilai jual semula.",
+  "objection": "SA lain bagi rebat dan hadiah lebih banyak untuk kereta yang sama.",
+  "habit": "Naik LRT dan bas setiap hari"
+ },
+ {
+  "id": "P008",
+  "name": "Noor",
+  "age": 28,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 25000,
+  "behaviour": "Kira bulanan dahulu",
+  "behaviour_how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model.",
+  "objection": "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+  "habit": "Hantar duit kepada ibu bapa setiap bulan"
+ },
+ {
+  "id": "P009",
+  "name": "Fatima",
+  "age": 23,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 23000,
+  "behaviour": "Ikut keluarga atau kawan",
+  "behaviour_how": "Ibu bapa atau kawan banyak mempengaruhi keputusan, dan mungkin ada SA yang mereka kenal.",
+  "objection": "SA ni baru, belum ada bukti. Kenapa aku patut percaya dia?",
+  "habit": "Hantar duit kepada ibu bapa setiap bulan"
+ },
+ {
+  "id": "P010",
+  "name": "Cole",
+  "age": 26,
+  "segment": "Gaji lebih selesa, sekitar RM3,500 hingga RM5,500 sebulan",
+  "income": 48000,
+  "behaviour": "Ikut keluarga atau kawan",
+  "behaviour_how": "Ibu bapa atau kawan banyak mempengaruhi keputusan, dan mungkin ada SA yang mereka kenal.",
+  "objection": "SA ni baru, belum ada bukti. Kenapa aku patut percaya dia?",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P011",
+  "name": "Luca",
+  "age": 20,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 21000,
+  "behaviour": "Banding banyak SA",
+  "behaviour_how": "Anda WhatsApp beberapa SA dan pilih rebat atau hadiah paling banyak.",
+  "objection": "SA ni baru, belum ada bukti. Kenapa aku patut percaya dia?",
+  "habit": "Naik LRT dan bas setiap hari"
+ },
+ {
+  "id": "P012",
+  "name": "Mira",
+  "age": 25,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 28000,
+  "behaviour": "Banding Perodua dan Proton",
+  "behaviour_how": "Anda bandingkan Saga dengan Axia, Bezza dan Myvi, termasuk nilai jual semula.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Tengok TikTok sejam setiap malam"
+ },
+ {
+  "id": "P013",
+  "name": "Daniel",
+  "age": 28,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 40000,
+  "behaviour": "Kira bulanan dahulu",
+  "behaviour_how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P014",
+  "name": "Seth",
+  "age": 23,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 30000,
+  "behaviour": "Nak cepat",
+  "behaviour_how": "Anda perlukan kereta untuk kerja dan pilih siapa yang boleh uruskan dengan cepat.",
+  "objection": "Kereta terpakai lagi murah, dan aku tak perlu hutang 9 tahun.",
+  "habit": "Tumpang kereta kawan atau keluarga"
+ },
+ {
+  "id": "P015",
+  "name": "Omar",
+  "age": 27,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 23000,
+  "behaviour": "Ikut keluarga atau kawan",
+  "behaviour_how": "Ibu bapa atau kawan banyak mempengaruhi keputusan, dan mungkin ada SA yang mereka kenal.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P016",
+  "name": "Leila",
+  "age": 20,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 34000,
+  "behaviour": "Kira bulanan dahulu",
+  "behaviour_how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Pergi kerja naik motor, dan selalu basah bila hujan"
+ },
+ {
+  "id": "P017",
+  "name": "Alma",
+  "age": 23,
+  "segment": "Kerja gig atau bekerja sendiri, pendapatan tak tetap",
+  "income": 35000,
+  "behaviour": "Kira bulanan dahulu",
+  "behaviour_how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model.",
+  "objection": "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P018",
+  "name": "Yara",
+  "age": 27,
+  "segment": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+  "income": 27000,
+  "behaviour": "Tangguh dan simpan dulu",
+  "behaviour_how": "Anda berminat, tetapi biasanya tunggu sehingga simpanan cukup.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Tumpang kereta kawan atau keluarga"
+ },
+ {
+  "id": "P019",
+  "name": "Noah",
+  "age": 24,
+  "segment": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+  "income": 31000,
+  "behaviour": "Banding banyak SA",
+  "behaviour_how": "Anda WhatsApp beberapa SA dan pilih rebat atau hadiah paling banyak.",
+  "objection": "Nanti dah bagi dokumen atau deposit, SA senyap.",
+  "habit": "Masih bayar PTPTN setiap bulan"
+ },
+ {
+  "id": "P020",
+  "name": "Clara",
+  "age": 28,
+  "segment": "Gaji lebih selesa, sekitar RM3,500 hingga RM5,500 sebulan",
+  "income": 59000,
+  "behaviour": "Tangguh dan simpan dulu",
+  "behaviour_how": "Anda berminat, tetapi biasanya tunggu sehingga simpanan cukup.",
+  "objection": "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+  "habit": "Naik LRT dan bas setiap hari"
+ }
+]

@@ -1,0 +1,97 @@
+{
+ "n": 20,
+ "seed": 729315,
+ "customer": {
+  "business": "SA Proton: \"Kira dulu, baru beli\"",
+  "target": "orang bekerja berumur 20 hingga 30 tahun di sekitar Bukit Jalil, Kinrara dan Putrajaya, Malaysia, yang sedang fikir untuk beli kereta pertama. Semua angka wang (termasuk pendapatan tahunan anda) ialah Ringgit Malaysia (RM), bukan dolar. Untuk panel ini, 'buys' = true hanya jika anda akan WhatsApp SA ini DAN buat booking Saga melalui dia dalam sebulan; empat jawapan harga ialah harga penuh sebuah Proton Saga baru dalam RM. Tulis jawapan teks dalam Bahasa Melayu santai",
+  "age": [
+   20,
+   30
+  ],
+  "segments": [
+   {
+    "name": "Baru kerja, gaji sekitar RM1,700 hingga RM2,300 sebulan",
+    "share": 35,
+    "income": [
+     20400,
+     27600
+    ]
+   },
+   {
+    "name": "Kerja tetap beberapa tahun, gaji sekitar RM2,300 hingga RM3,500 sebulan",
+    "share": 35,
+    "income": [
+     27600,
+     42000
+    ]
+   },
+   {
+    "name": "Gaji lebih selesa, sekitar RM3,500 hingga RM5,500 sebulan",
+    "share": 15,
+    "income": [
+     42000,
+     66000
+    ]
+   },
+   {
+    "name": "Kerja gig atau bekerja sendiri, pendapatan tak tetap",
+    "share": 15,
+    "income": [
+     21600,
+     42000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Kira bulanan dahulu",
+    "share": 25,
+    "how": "Anda tengok ansuran bulanan dan baki gaji sebelum tengok model."
+   },
+   {
+    "name": "Banding banyak SA",
+    "share": 20,
+    "how": "Anda WhatsApp beberapa SA dan pilih rebat atau hadiah paling banyak."
+   },
+   {
+    "name": "Banding Perodua dan Proton",
+    "share": 20,
+    "how": "Anda bandingkan Saga dengan Axia, Bezza dan Myvi, termasuk nilai jual semula."
+   },
+   {
+    "name": "Ikut keluarga atau kawan",
+    "share": 15,
+    "how": "Ibu bapa atau kawan banyak mempengaruhi keputusan, dan mungkin ada SA yang mereka kenal."
+   },
+   {
+    "name": "Nak cepat",
+    "share": 10,
+    "how": "Anda perlukan kereta untuk kerja dan pilih siapa yang boleh uruskan dengan cepat."
+   },
+   {
+    "name": "Tangguh dan simpan dulu",
+    "share": 10,
+    "how": "Anda berminat, tetapi biasanya tunggu sehingga simpanan cukup."
+   }
+  ],
+  "objections": [
+   "Loan aku lulus ke? Gaji tak besar dan rekod kredit pun nipis.",
+   "SA ni baru, belum ada bukti. Kenapa aku patut percaya dia?",
+   "SA lain bagi rebat dan hadiah lebih banyak untuk kereta yang sama.",
+   "Bezza atau Axia lagi murah, dan nilai jual semula mungkin lebih baik.",
+   "Nanti dah bagi dokumen atau deposit, SA senyap.",
+   "Ansuran aku mampu, tapi minyak, insurans, tol dan parking macam mana?",
+   "Kereta terpakai lagi murah, dan aku tak perlu hutang 9 tahun.",
+   "Lama tak nak tunggu kereta sampai?"
+  ],
+  "habits": [
+   "Pergi kerja naik motor, dan selalu basah bila hujan",
+   "Naik LRT dan bas setiap hari",
+   "Tumpang kereta kawan atau keluarga",
+   "Tengok TikTok sejam setiap malam",
+   "Masih bayar PTPTN setiap bulan",
+   "Hantar duit kepada ibu bapa setiap bulan"
+  ]
+ },
+ "pitch": "Kira dulu, baru beli. Saya sales advisor Proton di Bukit Jalil, Kinrara dan Putrajaya, khas untuk pembeli kereta pertama.\nWhatsApp gaji dan komitmen bulanan anda. Saya kira ansuran, minyak, insurans dan servis, kemudian beritahu sama ada anda patut beli sekarang atau tunggu dulu. Percuma.\nProton Saga baru bermula RM38,990 (tanpa insurans). Anggaran ansuran dari RM427 sebulan untuk 9 tahun dengan deposit 10%, tertakluk kepada kelulusan bank.\nKalau anda teruskan, saya bantu urus dokumen loan, test drive dan pendaftaran di showroom, dan update status pada hari yang dijanjikan.\nSaya tak boleh jamin loan lulus atau tarikh kereta siap. Bayaran hanya ke akaun syarikat pengedar."
+}
